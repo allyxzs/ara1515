@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img">
+<rect width="900" height="420" rx="24" fill="#0a0f14"/>
+<text x="36" y="52" font-family="system-ui,sans-serif" font-size="26" font-weight="700" fill="#eef6f2">ARA 1515 — proposal totals (demo)</text>
+<text x="36" y="114" font-family="system-ui,sans-serif" font-size="17" fill="#a9bfb4">lump_sum</text>
+<rect x="300" y="92" width="216.2" height="30" rx="15" fill="#a3e635"/>
+<text x="528.2" y="114" font-family="system-ui,sans-serif" font-size="17" font-weight="700" fill="#a3e635">7200.00</text>
+<text x="36" y="176" font-family="system-ui,sans-serif" font-size="17" fill="#a9bfb4">installments_6</text>
+<rect x="300" y="154" width="300.9" height="30" rx="15" fill="#a3e635"/>
+<text x="612.9" y="176" font-family="system-ui,sans-serif" font-size="17" font-weight="700" fill="#a3e635">10019.87</text>
+<text x="36" y="238" font-family="system-ui,sans-serif" font-size="17" fill="#a9bfb4">installments_12</text>
+<rect x="300" y="216" width="377.3" height="30" rx="15" fill="#a3e635"/>
+<text x="689.3" y="238" font-family="system-ui,sans-serif" font-size="17" font-weight="700" fill="#a3e635">12564.98</text>
+<text x="36" y="300" font-family="system-ui,sans-serif" font-size="17" fill="#a9bfb4">installments_24</text>
+<rect x="300" y="278" width="520.0" height="30" rx="15" fill="#a3e635"/>
+<text x="832.0" y="300" font-family="system-ui,sans-serif" font-size="17" font-weight="700" fill="#a3e635">17318.69</text>
+</svg>
